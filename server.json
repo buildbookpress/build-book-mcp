@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.buildbookpress/build-book",
+  "title": "Build Book",
+  "description": "Create print-ready Amazon KDP colouring, puzzle, activity and picture books from ChatGPT and Claude.",
+  "version": "1.0.0",
+  "websiteUrl": "https://buildbook.press",
+  "repository": {
+    "url": "https://github.com/buildbookpress/build-book-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://buildbook.press/brand/logo/apple-touch-icon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.buildbook.press/mcp"
+    }
+  ]
+}
